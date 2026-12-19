@@ -24,7 +24,6 @@ class MyApp extends StatelessWidget {
 class ProfileCardPage extends StatelessWidget {
   const ProfileCardPage({super.key});
 
-  // Thay đổi các thông tin cá nhân tại đây
   final String fullName = 'Huỳnh Trí Thành';
   final String studentMajor = 'Sinh viên Công nghệ thông tin';
   final String studentId = 'MSSV: 0024416583';
@@ -93,7 +92,6 @@ class ProfileCardPage extends StatelessWidget {
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        // Ảnh đại diện dạng tròn dùng Image.network
                         Container(
                           padding: const EdgeInsets.all(4),
                           decoration: BoxDecoration(
@@ -156,7 +154,6 @@ class ProfileCardPage extends StatelessWidget {
                         ),
                         const SizedBox(height: 20),
 
-                        // Họ và tên
                         Text(
                           fullName,
                           textAlign: TextAlign.center,
@@ -169,7 +166,6 @@ class ProfileCardPage extends StatelessWidget {
                         ),
                         const SizedBox(height: 6),
 
-                        // Ngành học / Vai trò
                         Container(
                           padding: const EdgeInsets.symmetric(
                             horizontal: 14,
@@ -191,7 +187,6 @@ class ProfileCardPage extends StatelessWidget {
                         ),
                         const SizedBox(height: 8),
 
-                        // Mã số sinh viên
                         Text(
                           studentId,
                           style: const TextStyle(
@@ -202,7 +197,6 @@ class ProfileCardPage extends StatelessWidget {
                         ),
                         const SizedBox(height: 18),
 
-                        // Giới thiệu ngắn
                         Text(
                           studentBio,
                           textAlign: TextAlign.center,
@@ -214,7 +208,6 @@ class ProfileCardPage extends StatelessWidget {
                         ),
                         const SizedBox(height: 24),
 
-                        // Đường phân cách nhẹ
                         Container(
                           height: 1,
                           width: double.infinity,
@@ -222,7 +215,6 @@ class ProfileCardPage extends StatelessWidget {
                         ),
                         const SizedBox(height: 20),
 
-                        // Thông tin liên hệ
                         _buildInfoRow(
                           icon: Icons.email_outlined,
                           infoText: studentEmail,
