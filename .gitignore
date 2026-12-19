@@ -1,0 +1,31 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Flutter / Dart build artifacts (applies to all labs)
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/build/
+**/coverage/
+**/.widget_preview/
+**/ios/Flutter/.last_build_id
+
+# Android build / local / secrets
+**/android/.gradle/
+**/android/local.properties
+**/android/.cxx/
+**/android/captures/
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+**/key.properties
+**/*.keystore
+**/*.jks
