@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "177975196459",
+    "project_id": "th6-usermanagement",
+    "storage_bucket": "th6-usermanagement.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:177975196459:android:c3e1d9e4e8f7d398f1e36e",
+        "android_client_info": {
+          "package_name": "com.example.thuchanh6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGWeex5cmGG5zsqdDbxi-HezEGTdcVF-0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
